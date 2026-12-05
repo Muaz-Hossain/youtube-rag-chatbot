@@ -19,6 +19,6 @@ if st.button("Get Answer"):
                 st.success("Answer")
                 st.write(answer)
             except Exception as e:
-                st.error("an error occurred: {e}")
+                st.error(f"an error occurred: {e}")
     else:
         st.warning('please enter both video id and question')
